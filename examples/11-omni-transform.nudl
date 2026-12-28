@@ -26,3 +26,4 @@ fn canadian_sales(input: Sale[]) -> Sale[] {
 // INPUT -> FILTER -> OUTPUT
 // This is the basic deterministic transformation model
 // that can later lower into NUDL's typed IR.
+for sale in canadian_sales(sales) { print(sale.id, sale.product, sale.amount, sale.region); }

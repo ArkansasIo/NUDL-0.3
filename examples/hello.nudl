@@ -11,3 +11,5 @@ data people: Person {
 fn first_name(input: Person) -> text {
   return input.name
 }
+print(first_name(people[0]));
+print(len(people));

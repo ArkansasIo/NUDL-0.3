@@ -1,0 +1,1 @@
+{"description":"Standalone Noodle (NUDL 0.3) browser IDE in ide.html — zero dependencies. The vendored NUDL-IDE/ React app is separate and is not built by this package.","engines":{"node":">=18"},"name":"noodle-language-standalone-ide","private":true,"scripts":{"serve":"python3 -m http.server 3000","test":"node --test ide.test.mjs"},"type":"module","version":"0.3.0"}

@@ -34,3 +34,5 @@ fn pipeline(input: Numbers) -> i64 {
 // Semantic equivalents can eventually be imported from C, C++, Rust,
 // Go, Java, C#, Python, JavaScript, TypeScript, SQL, Haskell, etc.
 // and normalized into the same NUDL IR.
+let sample = Numbers { a: 10, b: 20 };
+print(pipeline(sample));

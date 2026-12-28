@@ -76,3 +76,5 @@ module Combined {
 //
 // This demonstrates composition inside NUDL rather than manually rewriting
 // either source module.
+let pair = Pair { a: 10, b: 20 };
+for r in combine(pair) { print(r.name, r.value); }

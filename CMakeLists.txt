@@ -25,3 +25,7 @@ add_test(NAME nudl_interpreter_test COMMAND nudl_interpreter_test)
 add_executable(nudl_codegen_test 07-tests/cpp/codegen_test.cpp)
 target_link_libraries(nudl_codegen_test PRIVATE nudl_frontend)
 add_test(NAME nudl_codegen_test COMMAND nudl_codegen_test)
+
+add_executable(nudl_language_test 07-tests/cpp/language_test.cpp)
+target_link_libraries(nudl_language_test PRIVATE nudl_runtime)
+add_test(NAME nudl_language_test COMMAND nudl_language_test)

@@ -25,3 +25,4 @@ fn line_total(item: Product) -> f64 {
 //
 // INPUT: input
 // OUTPUT: line totals + grand total
+for item in input { print(item.name, line_total(item)); }

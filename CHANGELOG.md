@@ -2,6 +2,13 @@
 
 ## Unreleased — NUDL 0.3 development
 
+### nudlc 0.3.1 — working language + standalone IDE (2026-12-28)
+- Fixed `print` parsing so hello-world runs; added `--run/--check/-e`/stdin/`--tokens/--help/--version`.
+- Lexer/parser/interpreter: logical and compound operators, for-in, break/continue, index/member/method calls, structs, schema/data with validation/defaults/`where`, arrays and string builtins, scopes, const enforcement, recursion and step guards, clear runtime errors.
+- Code generation verified executing for C++, Python, and JavaScript; other registered targets honestly report not implemented.
+- Added runnable stdlib, language tests (ctest 4/4, every example runs), `run-examples.sh`, and single-file browser IDE `ide.html` with `ide.test.mjs` (9/9).
+- Known limits: types parsed, not statically type-checked; no module/package system yet; `where`/regex interpreter-only.
+
 ### Native compiler
 - Hardened parser token access at end-of-input and changed failed expectations to report diagnostics without advancing arbitrarily.
 - Added simple variable assignment statements to the native AST, parser, interpreter, and C++ emitter.

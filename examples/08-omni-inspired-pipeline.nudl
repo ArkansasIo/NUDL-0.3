@@ -38,3 +38,6 @@ data output_valid: SensorReading {
 // OUTPUT: output_valid
 // AGGREGATE: average_value(output_valid)
 // EXPECTED AVERAGE: 21.3333333333...
+let valid = valid_readings(input_readings);
+print(len(valid));
+print(average_value(valid));
